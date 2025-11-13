@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\bin\Debug\net8.0\ConsoleAppCFFTASKU6.exe
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\bin\Debug\net8.0\ConsoleAppCFFTASKU6.deps.json
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\bin\Debug\net8.0\ConsoleAppCFFTASKU6.runtimeconfig.json
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\bin\Debug\net8.0\ConsoleAppCFFTASKU6.dll
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\bin\Debug\net8.0\ConsoleAppCFFTASKU6.pdb
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ConsoleAppCFFTASKU6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ConsoleAppCFFTASKU6.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ConsoleAppCFFTASKU6.AssemblyInfo.cs
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ConsoleAppCFFTASKU6.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ConsoleAppCFFTASKU6.dll
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\refint\ConsoleAppCFFTASKU6.dll
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ConsoleAppCFFTASKU6.pdb
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ConsoleAppCFFTASKU6.genruntimeconfig.cache
+C:\Users\student\source\repos\ConsoleAppCFFTASKU6\ConsoleAppCFFTASKU6\obj\Debug\net8.0\ref\ConsoleAppCFFTASKU6.dll
